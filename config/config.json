@@ -1,0 +1,55 @@
+{
+    "window": {
+        "x": 100,
+        "y": 100,
+        "width": 400,
+        "height": 400
+    },
+    "map_images_dir": "D:/mnmlauncher/Map_images",
+    "zone_maps": {
+        "Night Harbor": "Night_harbor_V2.jpg",
+        "Night Harbor 1-4": "Night_harbor_V2.jpg"
+    },
+    "default_zone": "Night Harbor",
+    "fps": 30,
+    "hotkeys": {
+        "toggle_visible": "ctrl+m",
+        "toggle_click_through": "ctrl+shift+m",
+        "zoom_in": "ctrl+=",
+        "zoom_out": "ctrl+-"
+    },
+    "zoom": {
+        "min": 0.05,
+        "max": 2.0,
+        "default": 0.15,
+        "scroll_step": 0.02
+    },
+    "calibration": {
+        "points": [
+            [393.4, -760.2, 1425, 2545],
+            [714.8, -1407.8, 4034, 1570],
+            [41.3, -1162.5, 2985, 3755]
+        ],
+        "transform": {
+            "a": 0.110111,
+            "b": -3.974074,
+            "tx": -1639.41,
+            "c": -3.290723,
+            "d": -0.127607,
+            "ty": 3742.56,
+            "rotation_deg": 88.41
+        }
+    },
+    "memory": {
+        "process_name": "mnm.exe",
+        "dll_name": "GameAssembly.dll",
+        "pointer_chain_offsets": ["0x546D3F8", "0xB8", "0x0", "0xC0", "0x100"],
+        "update_interval_ms": 100
+    },
+    "player_marker": {
+        "color": [0, 255, 0],
+        "size": 10,
+        "outline_color": [0, 0, 0],
+        "outline_width": 2
+    }
+}
